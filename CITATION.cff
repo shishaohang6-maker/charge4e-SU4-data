@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+title: "Data for High-temperature charge-4e superconductivity in SU(4) interacting fermions"
+version: 1.0.0
+date-released: 2026-07-13
+authors:
+  - family-names: Shi
+    given-names: Shao-Hang
+  - family-names: Wu
+    given-names: Zhengzhi
+  - family-names: Hu
+    given-names: Jiangping
+  - family-names: Li
+    given-names: Zi-Xiang
+keywords:
+  - charge-4e superconductivity
+  - SU(4) fermions
+  - quantum Monte Carlo
+  - superfluid stiffness
+  - stochastic analytic continuation
+
